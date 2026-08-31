@@ -6,17 +6,17 @@
     <description>Latest updates for Moreboxed</description>
     <language>en</language>
     <item>
-      <title>Version 0.1.68</title>
-      <pubDate>Tue, 30 Jun 2026 06:30:55 +0000</pubDate>
-      <sparkle:version>68</sparkle:version>
-      <sparkle:shortVersionString>0.1.68</sparkle:shortVersionString>
+      <title>Version 0.1.69</title>
+      <pubDate>Mon, 31 Aug 2026 05:32:38 +0000</pubDate>
+      <sparkle:version>69</sparkle:version>
+      <sparkle:shortVersionString>0.1.69</sparkle:shortVersionString>
       <description><![CDATA[
-        <p>Moreboxed 0.1.68 release. See <a href="https://github.com/moreboxed/moreboxed/releases/tag/v0.1.68">release notes</a>.</p>
+        <p>Moreboxed 0.1.69 release. See <a href="https://github.com/moreboxed/moreboxed/releases/tag/v0.1.69">release notes</a>.</p>
       ]]></description>
       <enclosure
-        url="https://github.com/moreboxed/releases/releases/download/v0.1.68/Moreboxed-0.1.68.zip"
-        sparkle:edSignature="jE2kYXySwNTxVuKZ3z3rFugcAf0Ey5A29n0Og1KtS3kg8SrVvvnEPLrhpHmtaqPxS8muEUrFD5N4nXCzwtxWBg=="
-        length="9406795"
+        url="https://github.com/moreboxed/releases/releases/download/v0.1.69/Moreboxed-0.1.69.zip"
+        sparkle:edSignature="O1aB+UIQaaZSuSS7pzst+OJbK6S491b0dWrBqNeORHFACN1rAmfP0zNZzJ2ZOA73wyzY4JXBe76wF3INA4jVAw=="
+        length="9439494"
         type="application/octet-stream"
       />
     </item>
