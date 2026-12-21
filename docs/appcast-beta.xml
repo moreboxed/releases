@@ -6,15 +6,15 @@
     <language>en</language>
     <item>
       <title>Moreboxed 0.2.0-beta.1</title>
-      <pubDate>Mon, 21 Dec 2026 20:27:06 +0000</pubDate>
-      <sparkle:version>1002</sparkle:version>
+      <pubDate>Mon, 21 Dec 2026 20:40:04 +0000</pubDate>
+      <sparkle:version>1003</sparkle:version>
       <sparkle:shortVersionString>0.2.0-beta.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure
         url="https://github.com/moreboxed/releases/releases/download/v0.2.0-beta.1/Moreboxed-0.2.0-beta.1-arm64.zip"
-        length="35639694"
+        length="35653178"
         type="application/octet-stream"
-        sparkle:edSignature="5ZtzH3QMwSbIgTsYPD2zyR44wt3sgvakLIvxoS4hjuhgs6ceOr+rDfJWeN3khN0f+s8UAaFMETN57oR0qh0RDg==" />
+        sparkle:edSignature="opEuhy+K4/oTFV12UESgV4WmUkqHR7izwd5VgVnl9eyYT6nZFXzeLFRNikZ1GcKUpBIoGRwyOrBg+uVgbiY3BA==" />
     </item>
   </channel>
 </rss>
