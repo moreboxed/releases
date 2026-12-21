@@ -5,16 +5,16 @@
     <link>https://info.moreboxed.com/appcast-beta.xml</link>
     <language>en</language>
     <item>
-      <title>Moreboxed 0.2.0-beta.1</title>
-      <pubDate>Mon, 21 Dec 2026 20:40:04 +0000</pubDate>
-      <sparkle:version>1003</sparkle:version>
-      <sparkle:shortVersionString>0.2.0-beta.1</sparkle:shortVersionString>
+      <title>Moreboxed 0.2.0-beta.2</title>
+      <pubDate>Mon, 21 Dec 2026 21:30:03 +0000</pubDate>
+      <sparkle:version>1004</sparkle:version>
+      <sparkle:shortVersionString>0.2.0-beta.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/moreboxed/releases/releases/download/v0.2.0-beta.1/Moreboxed-0.2.0-beta.1-arm64.zip"
-        length="35653178"
+        url="https://github.com/moreboxed/releases/releases/download/v0.2.0-beta.2/Moreboxed-0.2.0-beta.2-arm64.zip"
+        length="35653162"
         type="application/octet-stream"
-        sparkle:edSignature="opEuhy+K4/oTFV12UESgV4WmUkqHR7izwd5VgVnl9eyYT6nZFXzeLFRNikZ1GcKUpBIoGRwyOrBg+uVgbiY3BA==" />
+        sparkle:edSignature="lH9g1IpCs7zbo+k6TbFq5sXq3b6cay7AnxKVzbf9yz+6RBwBZiS+b2Z6vqZedUdgqCPrG6ZPvGRYO8oie2J8CA==" />
     </item>
   </channel>
 </rss>
