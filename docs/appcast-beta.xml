@@ -5,17 +5,17 @@
     <link>https://info.moreboxed.com/appcast-beta.xml</link>
     <language>en</language>
     <item>
-      <title>Moreboxed 0.2.0-beta.11</title>
-      <pubDate>Tue, 22 Dec 2026 06:38:19 +0000</pubDate>
-      <description><![CDATA[<p>Moreboxed 0.2.0-beta.11 for Apple Silicon (macOS 15.0+).</p><p>Supports Linux Server, Linux Desktop, macOS, Windows 11 ARM64, and Android VMs with live daemon upgrades and non-destructive migration from Moreboxed 0.1.</p><p><a href="https://github.com/moreboxed/releases/releases/tag/v0.2.0-beta.11">View release notes</a></p>]]></description>
-      <sparkle:version>1015</sparkle:version>
-      <sparkle:shortVersionString>0.2.0-beta.11</sparkle:shortVersionString>
+      <title>Moreboxed 0.2.0-beta.12</title>
+      <pubDate>Tue, 22 Dec 2026 06:49:15 +0000</pubDate>
+      <description><![CDATA[<p>Moreboxed 0.2.0-beta.12 for Apple Silicon (macOS 15.0+).</p><p>Supports Linux Server, Linux Desktop, macOS, Windows 11 ARM64, and Android VMs with live daemon upgrades and non-destructive migration from Moreboxed 0.1.</p><p><a href="https://github.com/moreboxed/releases/releases/tag/v0.2.0-beta.12">View release notes</a></p>]]></description>
+      <sparkle:version>1016</sparkle:version>
+      <sparkle:shortVersionString>0.2.0-beta.12</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/moreboxed/releases/releases/download/v0.2.0-beta.11/Moreboxed-0.2.0-beta.11-arm64.zip"
-        length="36512045"
+        url="https://github.com/moreboxed/releases/releases/download/v0.2.0-beta.12/Moreboxed-0.2.0-beta.12-arm64.zip"
+        length="36512253"
         type="application/octet-stream"
-        sparkle:edSignature="cYMEy11HfgHj/6+oT9fbiDf+5RqbenOYvk/5IcxRLouOhFAZLy3wvm03QXtAZBx2ehjvG/h9vgwK1gpAZkqGCg==" />
+        sparkle:edSignature="8fBt62HUfUXKMfdBr/mojn8zaqn4jbdJ9SIJu+nhPtudlRRgyd/JtLnrSwoZdfe1mbCHQrDmFUhIThj0LYvGBw==" />
     </item>
   </channel>
 </rss>
