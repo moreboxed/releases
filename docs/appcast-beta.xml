@@ -5,17 +5,17 @@
     <link>https://info.moreboxed.com/appcast-beta.xml</link>
     <language>en</language>
     <item>
-      <title>Moreboxed 0.2.0-beta.7</title>
-      <pubDate>Tue, 22 Dec 2026 03:33:49 +0000</pubDate>
-      <description><![CDATA[<p>Moreboxed 0.2.0-beta.7 for Apple Silicon (macOS 15.0+).</p><p>Supports Linux Server, Linux Desktop, macOS, Windows 11 ARM64, and Android VMs with live daemon upgrades and non-destructive migration from Moreboxed 0.1.</p><p><a href="https://github.com/moreboxed/releases/releases/tag/v0.2.0-beta.7">View release notes</a></p>]]></description>
-      <sparkle:version>1010</sparkle:version>
-      <sparkle:shortVersionString>0.2.0-beta.7</sparkle:shortVersionString>
+      <title>Moreboxed 0.2.0-beta.8</title>
+      <pubDate>Tue, 22 Dec 2026 04:10:38 +0000</pubDate>
+      <description><![CDATA[<p>Moreboxed 0.2.0-beta.8 for Apple Silicon (macOS 15.0+).</p><p>Supports Linux Server, Linux Desktop, macOS, Windows 11 ARM64, and Android VMs with live daemon upgrades and non-destructive migration from Moreboxed 0.1.</p><p><a href="https://github.com/moreboxed/releases/releases/tag/v0.2.0-beta.8">View release notes</a></p>]]></description>
+      <sparkle:version>1011</sparkle:version>
+      <sparkle:shortVersionString>0.2.0-beta.8</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
       <enclosure
-        url="https://github.com/moreboxed/releases/releases/download/v0.2.0-beta.7/Moreboxed-0.2.0-beta.7-arm64.zip"
-        length="36449664"
+        url="https://github.com/moreboxed/releases/releases/download/v0.2.0-beta.8/Moreboxed-0.2.0-beta.8-arm64.zip"
+        length="36451546"
         type="application/octet-stream"
-        sparkle:edSignature="Sk6rEcahNzapEfkQbKobk6M2dtO8IvPX51K9SMkl0JBAyHVqKN3YZr4AAHvwOnWw0Y+T3XxVvsqrAtUlEqEpDQ==" />
+        sparkle:edSignature="fcBub0VJBHYcY2lzCBGZD4WXBdFurOOk7to1QSIU6x8zM7Y8EHIdKVw/SNgMrsyYvcrSAO9PnCzXRTdZzGOvCA==" />
     </item>
   </channel>
 </rss>
