@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>Moreboxed Releases</title>
+    <link>https://info.moreboxed.com/appcast.xml</link>
+    <language>en</language>
+    <item>
+      <title>Moreboxed 0.2.3</title>
+      <pubDate>Fri, 25 Dec 2026 19:17:13 +0000</pubDate>
+      <description><![CDATA[<h3>Highlights</h3>
+<h4>Android 16 / LineageOS 24.0: 3D GPU Fix, Automatic Setup Bypass, &amp; Instant Warm Clones</h4>
+<ul>
+<li><strong>Android 16 3D GPU acceleration fix (MVMM):</strong> Fixed a <code>virglrenderer</code> GL context synchronization bug across sub-context create/destroy that caused <code>GL_INVALID_FRAMEBUFFER_OPERATION</code> errors and black screens in SurfaceFlinger on Android 16 / LineageOS 24.0. Android VMs now boot cleanly with full 3D GPU acceleration enabled by default (<code>--gpu-3d</code>).</li>
+<li><strong>Automatic Setup Wizard bypass:</strong> Fresh Android VMs automatically skip the first-boot Setup Wizard without manual clicking. Moreboxed attempts fast ADB provisioning first and seamlessly falls back to Vision OCR + native touch gestures on Android 16 (<code>adbd_tradeinmode</code>) until the Home screen is ready.</li>
+<li><strong>Post-setup APFS warm cache for Android:</strong> Enabled by default (<code>Settings -&gt; Storage -&gt; Warm Caches</code>). After a fresh Android VM completes setup and stops cleanly, Moreboxed saves a post-setup APFS warm cache so subsequent Android VMs clone in under a second and boot directly past the Setup Wizard.</li>
+<li><strong>ADB error handling fix:</strong> Properly detects <code>adbd</code> shell rejections (<code>CLSE</code> with <code>remoteID == 0</code>) instead of treating rejected commands as empty successes.</li>
+</ul>
+<h4>In-App Update Channels &amp; Release Notes</h4>
+<ul>
+<li><strong>Stable / Preview update channel toggle:</strong> Switch between <strong>Stable</strong> (<code>appcast.xml</code>) and <strong>Preview</strong> (<code>appcast-preview.xml</code>) channels directly in <code>Settings -&gt; General -&gt; Software Updates</code>, with an automatic update check when switching channels.</li>
+<li><strong>Formatted release notes in the updater &amp; Settings:</strong> Release builds now render Markdown release notes directly into the Sparkle appcast feed, with a <strong>Release Notes</strong> popover available in both the update banner and <code>Settings -&gt; General -&gt; Software Updates</code>.</li>
+</ul>
+<h4>Live-Upgrade Runtime Update Banner</h4>
+<ul>
+<li><strong>Running-VM runtime update indicator:</strong> Because Moreboxed keeps running VMs alive across app upgrades, any VM still running on an older <code>mbvm-worker</code> binary now displays an inline <strong>&quot;Runtime update available&quot;</strong> banner with a one-click <strong>Restart VM</strong> action in the VM detail view (and reports <code>runtime_update=available</code> in <code>mb status</code>).</li>
+</ul>
+<h4>macOS Storage &amp; Image Management</h4>
+<ul>
+<li><strong>Direct macOS IPSW downloads in Settings:</strong> Added a macOS version picker (<strong>Tahoe</strong>, <strong>Sequoia</strong>, <strong>Sonoma</strong>), Download button, and Cached badge under <code>Settings -&gt; Storage -&gt; OS Images &amp; Warm Caches</code>, so you can pre-download or manage macOS restore images directly from the GUI.</li>
+</ul>
+<h3>Upgrade Notes (from 0.2.2)</h3>
+<ul>
+<li><strong>Zero-downtime upgrade:</strong> Updating <code>Moreboxed.app</code> hot-reloads <code>mbd</code> automatically while keeping existing VMs running.</li>
+<li><strong>Picking up the new VM worker runtime:</strong> Any VM that was already running before the upgrade will now show the new <strong>Runtime update available</strong> banner. Restart that VM whenever convenient to switch it onto the 0.2.3 <code>mbvm-worker</code> binary (including the Android 3D GPU fix).</li>
+</ul>
+<p><a href="https://github.com/moreboxed/releases/releases/tag/v0.2.3">View full release notes</a></p>]]></description>
+      <sparkle:version>1024</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/moreboxed/releases/releases/download/v0.2.3/Moreboxed-0.2.3-arm64.zip"
+        length="40437587"
+        type="application/octet-stream"
+        sparkle:edSignature="sPx7/5L7nDZcaxoVuvYtv/dJSuJMPDJ3u3nsokEKHS7Jk0LaLWTMYQY9I7Hcy9Q7PQorYCFFzJWogGIQrPeaAA==" />
+    </item>
+  </channel>
+</rss>
