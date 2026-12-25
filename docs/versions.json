@@ -1,8 +1,8 @@
 {
-  "version": "0.2.1",
-  "download_url": "https://github.com/moreboxed/releases/releases/download/v0.2.1/Moreboxed-0.2.1-arm64.zip",
-  "dmg_url": "https://github.com/moreboxed/releases/releases/download/v0.2.1/Moreboxed-0.2.1-arm64.dmg",
-  "sha256": "de3536313b4b32e38354ca8ee64c31424aa1ba3254951d735de69abefb89e444",
-  "dmg_sha256": "d85be04688e2cb9d12c41d560c98a13e8745c34315173e92b4fa13d2e469530d",
-  "released_at": "2026-12-23T02:10:43Z"
+  "version": "0.2.2",
+  "download_url": "https://github.com/moreboxed/releases/releases/download/v0.2.2/Moreboxed-0.2.2-arm64.zip",
+  "dmg_url": "https://github.com/moreboxed/releases/releases/download/v0.2.2/Moreboxed-0.2.2-arm64.dmg",
+  "sha256": "8f65540faeb4d259f48264bf4c82dfe79c5da4431d9d8925b6b01cac7094bf01",
+  "dmg_sha256": "9dde6eba448e389d3846680076ec1d0910e59c4bc7b193689d4032782337b492",
+  "released_at": "2026-12-25T03:46:01Z"
 }
